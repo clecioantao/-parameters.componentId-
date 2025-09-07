@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: teste-123
+  description: aaaaaaaaaa
+spec:
+  type: service
+  owner: clecioantao
+  system: app
+  lifecycle: experimental
